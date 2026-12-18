@@ -1,0 +1,36 @@
+2026-06-24 17:36:58,211 - modules.trainer - WARNING - cv2.face is unavailable. Using fallback LBP histogram recognizer.
+2026-06-24 17:43:06,898 - utils.utils - INFO - ==================================================
+2026-06-24 17:43:06,899 - utils.utils - INFO - Starting Face Recognition Attendance System
+2026-06-24 17:43:06,899 - utils.utils - INFO - ==================================================
+2026-06-24 17:43:07,344 - utils.utils - INFO - Initializing GUI...
+2026-06-24 17:43:08,685 - utils.utils - INFO - GUI loaded successfully
+2026-06-24 17:43:08,690 - utils.utils - INFO - Application started!
+2026-06-24 17:44:43,595 - modules.registration - INFO - Face captured: e:\coding\professionL Projects\Face Recognition System\dataset\251-NUN-0018\251-NUN-0018_001.jpg
+2026-06-24 17:44:55,828 - modules.registration - INFO - Face captured: e:\coding\professionL Projects\Face Recognition System\dataset\251-NUN-0018\251-NUN-0018_002.jpg
+2026-06-24 17:45:00,973 - modules.registration - INFO - Registration cancelled by user
+2026-06-24 17:45:01,301 - modules.registration - INFO - Registration complete for Yasir Afridi: 2 faces captured
+2026-06-24 17:45:01,312 - utils.database - INFO - User added: Yasir Afridi (251-NUN-0018)
+2026-06-24 17:45:01,314 - modules.registration - INFO - User registered successfully: Yasir Afridi (251-NUN-0018)
+2026-06-24 17:45:45,664 - utils.utils - INFO - Application closed
+2026-06-24 17:45:45,705 - utils.utils - INFO - ==================================================
+2026-12-17 04:22:45,705 - utils.utils - INFO - ==================================================
+2026-12-17 04:22:45,706 - utils.utils - INFO - Starting Face Recognition Attendance System
+2026-12-17 04:22:45,706 - utils.utils - INFO - ==================================================
+2026-12-17 04:22:46,215 - utils.utils - INFO - Initializing GUI...
+2026-12-17 04:22:46,531 - utils.utils - INFO - GUI loaded successfully
+2026-12-17 04:22:46,531 - utils.utils - INFO - Application started!
+2026-12-17 04:23:38,244 - modules.registration - WARNING - No face detected in uploaded image: D:/Personal/pic2.PNG
+2026-12-17 04:24:26,973 - modules.registration - INFO - Face captured: d:\Coding\Machine-Learning-and-Data-Science-Projects\Face Attendance System\Face-Detection-Attendance-System-main\Face Recognition System\dataset\251-NUN-0021\251-NUN-0021_001.jpg
+2026-12-17 04:24:28,291 - modules.registration - INFO - Face captured: d:\Coding\Machine-Learning-and-Data-Science-Projects\Face Attendance System\Face-Detection-Attendance-System-main\Face Recognition System\dataset\251-NUN-0021\251-NUN-0021_002.jpg
+2026-12-17 04:24:36,699 - modules.registration - INFO - Registration cancelled by user
+2026-12-17 04:24:37,097 - modules.registration - INFO - Registration complete for Saad ALi: 2 faces captured
+2026-12-17 04:24:37,107 - utils.database - INFO - User added: Saad ALi (251-NUN-0021)
+2026-12-17 04:24:37,108 - modules.registration - INFO - User registered successfully: Saad ALi (251-NUN-0021)
+2026-12-17 04:24:57,774 - utils.database - WARNING - All database data cleared!
+2026-12-17 04:25:02,069 - utils.database - INFO - Database vacuumed successfully
+2026-12-17 04:25:15,471 - modules.trainer - WARNING - cv2.face is unavailable. Using fallback LBP histogram recognizer.
+2026-12-17 04:25:15,488 - modules.trainer - INFO - Training user 251-NUN-0018 with 2 images
+2026-12-17 04:25:15,509 - modules.trainer - INFO - Training user 251-NUN-0021 with 4 images
+2026-12-17 04:25:15,686 - modules.trainer - INFO - Model trained. type=simple_lbp users=2 processed=6 failed=0
+2026-12-17 04:25:51,445 - utils.utils - INFO - Application closed
+2026-12-17 04:25:51,445 - utils.utils - INFO - ==================================================
